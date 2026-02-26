@@ -1,0 +1,215 @@
+2026-02-26T16:57:46 [INFO] __main__: ============================================================
+2026-02-26T16:57:46 [INFO] __main__: Kalshi News-Trading Bot starting up
+2026-02-26T16:57:46 [INFO] __main__: Mode: DRY RUN
+2026-02-26T16:57:46 [INFO] __main__: Confidence threshold: 0.75
+2026-02-26T16:57:46 [INFO] __main__: Max contracts per trade: 10
+2026-02-26T16:57:46 [INFO] __main__: ============================================================
+2026-02-26T16:57:46 [INFO] src.utils.database: Database initialized at data/trades.db
+2026-02-26T16:57:47 [WARNING] __main__: Could not load positions: Expecting value: line 1 column 1 (char 0)
+2026-02-26T16:57:47 [INFO] __main__: All tasks running. Press [K] to toggle kill switch, [Q] to quit.
+2026-02-26T16:57:47 [INFO] src.ingestion.rss_scraper: RSS ingester: monitoring 7 feeds
+2026-02-26T16:57:47 [INFO] src.ingestion.base: [rss] Ingester started (poll_interval=5.0s)
+2026-02-26T16:57:47 [INFO] src.ingestion.twitter_scraper: Nitter ingester: monitoring 4 accounts via https://nitter.net
+2026-02-26T16:57:47 [INFO] src.ingestion.base: [nitter] Ingester started (poll_interval=10.0s)
+2026-02-26T16:57:47 [INFO] src.ingestion.fed_scraper: Fed scraper started (poll=3.0s)
+2026-02-26T16:57:47 [INFO] src.ingestion.base: [fed] Ingester started (poll_interval=3.0s)
+2026-02-26T16:57:47 [INFO] src.execution.engine: ExecutionEngine consuming from queue...
+2026-02-26T16:57:47 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:57:47 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:57:47 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:57:47 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:57:47 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:57:47 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:57:47 [INFO] src.ingestion.base: [fed] +30 new item(s) queued
+2026-02-26T16:57:47 [INFO] src.ingestion.base: [rss] +20 new item(s) queued
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrMhQcTiFWsnCzkyp'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrRRMurVgx9xLsqSF'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrTQ4z1YnN2tmcEY4'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrRuojGL8jLHWu2Fu'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrQRZdbVPT9RarTJN'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrY7auTr5bAUKT6N2'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrWNtmKnBWFz3BTij'}
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrXcqj6Qi3fqfQJ8N'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrWsiugvC7qVpExGE'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqriXoNsztTDCWzWJx'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrQRnueV2S1nTZsBp'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrmVy9o7xtcv36qnt'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrsCn38bZL9K8rj2K'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrshtM9vX7SmjuEjX'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrvBkKckHHbMJFeLe'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrshdSVWU6Dacyc1t'}
+2026-02-26T16:57:47 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:47 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqrxQospoNkQjjXw9g'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqs38GMJC2Me3smdYf'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqs5MboTXGG5zD9qEZ'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqs8pvVTXvJK4Ed5WZ'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqs28ygzKfHXMptafd'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsEXpsG36MjzQVbRZ'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqs4rv27oVeRRLGk1D'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsTBN6rvPWUYwTCKJ'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsQTEbUDB7ZZ7WsdZ'}
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsD3jLNQiq1QDZ7BD'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsVuVYb9nV7A57HtH'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsME6fAZP8nwqkdUr'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsKVg7PU82NQQrocH'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsbNEqiprP2suMJ1E'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsioRDkJNujhFSeKk'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsMipBZQMuswazM9d'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsn2GjgDArgrH28Gx'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsp1daAfheUT2epBc'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsomAbemsXHmUax24'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsbccDJKQXpPrKTRn'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsuDTgAxZuno7Z9AG'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsvhrXaJ2akNUAtMW'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsxScG1STMSp65eMB'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqt49XSpWmhMQePhMX'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqt87UCeeR95oXTih8'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqsuxiLNUNEjTEFqqk'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqt9bZqzn8pvX5aejG'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqtF4AzqPGzLKH4Nxi'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqt68QrSNjEghpbnaY'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqtGncvHigup7ovfH3'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqtCpbU3VpJyasESWW'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqtPEzkwcgjvSWbZnn'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqtQj1sVCzoSrC8JYf'}
+2026-02-26T16:57:48 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+2026-02-26T16:57:48 [ERROR] src.signal.analyzer: Claude API error: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CYXRqtUCFatQPhFDYD5Pz'}
+2026-02-26T16:57:50 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:57:50 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:57:50 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:57:50 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:57:50 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:57:50 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:57:53 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:57:53 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:57:53 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:57:53 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:57:53 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:57:53 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:57:56 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:57:56 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:57:56 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:57:56 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:57:56 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:57:56 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:57:59 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:57:59 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:57:59 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:57:59 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:57:59 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:57:59 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:02 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:02 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:02 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:02 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:02 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:02 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:03 [INFO] src.dashboard.cli: Quit key pressed.
+2026-02-26T16:58:06 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:06 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:06 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:06 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:06 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:06 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:09 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:09 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:09 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:09 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:09 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:09 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:12 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:12 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:12 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:12 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:12 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:12 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:15 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:15 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:15 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:15 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:15 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:15 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:18 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:18 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:18 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:18 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:18 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:18 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:21 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:21 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:21 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:21 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:21 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:21 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:24 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:24 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:24 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:24 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:24 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:24 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:27 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:27 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:27 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:27 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:27 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:27 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:30 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:30 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:30 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:30 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:30 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:30 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
+2026-02-26T16:58:33 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meetings on January 20 and 28, 2026
+2026-02-26T16:58:33 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Federal Open Market Committee, January 27–28, 2026
+2026-02-26T16:58:33 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve issues FOMC statement
+2026-02-26T16:58:33 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Open Market Committee reaffirms its "Statement on Longer-Run Goals and Monetary Policy Strategy"
+2026-02-26T16:58:33 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Federal Reserve Board announces the designation of the Chairs and Deputy Chairs of the 12 Federal Reserve Banks for 2026
+2026-02-26T16:58:33 [WARNING] src.ingestion.fed_scraper: FED PRIORITY ITEM: Minutes of the Board's discount rate meeting on December 10, 2025
